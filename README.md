@@ -2,7 +2,7 @@
 📌 Tiện ích hỗ trợ kiểm tra kết quả tìm kiếm tại Google SERP ⚡
 
 ### Tải xuống và sử dụng: [▶ Xem hướng dẫn trên YouTube](https://youtu.be/dwh3pf9rNOk)
-- Bước 1: Tải xuống tại 👉 [Extension](https://github.com/7vnguyenvu/sevn_serpextractor/archive/refs/heads/main.zip)
+- Bước 1: Tải xuống tại 👉 [Bản phát hành mới nhất](https://github.com/7vnguyenvu/sevn_serpextractor/releases)
 - Bước 2: Giải nén file
 - Bước 3: Mở trình duyệt và vào phần "Manager extensions" (chrome://extensions)
 - Bước 4: Bật trạng thái cho nhà phát triển và load Folder vừa giải nén
